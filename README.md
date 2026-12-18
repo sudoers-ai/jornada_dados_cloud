@@ -153,8 +153,8 @@ nunca o que você digitou, e não mexem no seu trabalho.
 ## 🚨 Chamados do dia a dia
 
 Depois da trilha, vem o trabalho de verdade: alguém da Liga abre um chamado, e o problema
-aparece **no seu ambiente**. Nesta entrega estão os 3 do 🟢 Júnior (`j1` a `j3`); o 🟡 Pleno
-e o 🔴 Sênior chegam depois.
+aparece **no seu ambiente**. São 9 no total: 3 do 🟢 Júnior (`j1` a `j3`), 3 do 🟡 Pleno
+(`p1` a `p3`) e 3 do 🔴 Sênior (`s1` a `s3`), do mais guiado ao mais aberto.
 
 | Comando | O que faz |
 |---|---|

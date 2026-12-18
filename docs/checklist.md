@@ -43,7 +43,9 @@ Marque cada item só depois de ver a evidência. `make status` mostra onde você
 
 ### 7) Chamados do dia a dia
 * [ ] `make cenarios` lista os chamados
-* [ ] `make conferir c=j1`, `c=j2`, `c=j3`: resolvidos
+* [ ] 🟢 Júnior: `make conferir c=j1`, `c=j2`, `c=j3`: resolvidos
+* [ ] 🟡 Pleno: `make conferir c=p1`, `c=p2`, `c=p3`: resolvidos
+* [ ] 🔴 Sênior: `make conferir c=s1`, `c=s2`, `c=s3`: resolvidos
 
 ### Ao fim de cada aula
 * [ ] `make derruba` (para os containers e mantém o progresso)
