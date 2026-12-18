@@ -249,3 +249,13 @@ Este projeto está licenciado sob a **Licença SUDOERS**.
 ---
 
 # ➡️ Comece em [trilha/01_storage-compute/README.md](./trilha/01_storage-compute/README.md)
+
+<!-- videos:inicio aprofundar -->
+## Para aprofundar
+
+Aulas e artigos mais longos, para quem quer ir além da trilha.
+
+**Processamento massivo paralelo**
+
+- [Um pouco sobre processamento massivo paralelo](https://medium.com/@aquino.vale/um-pouco-sobre-processamento-massivo-paralelo-5111ea82dfce) — artigo
+<!-- videos:fim aprofundar -->
