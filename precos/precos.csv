@@ -1,0 +1,9 @@
+servico,regiao,unidade,preco_usd,data,fonte
+armazenamento_gb_mes,us-east-1,GB/mês,0.023,2026-11-15,Tabela pública de preços (ilustrativa para o laboratório)
+egress_gb,us-east-1,GB,0.09,2026-11-15,Tabela pública de preços (ilustrativa para o laboratório)
+compute_hora,us-east-1,hora de máquina,0.192,2026-11-15,Tabela pública de preços (ilustrativa para o laboratório)
+requisicoes_1k,us-east-1,mil requisições,0.0004,2026-11-15,Tabela pública de preços (ilustrativa para o laboratório)
+armazenamento_gb_mes,sa-east-1,GB/mês,0.0405,2026-11-15,Tabela pública de preços (ilustrativa para o laboratório)
+egress_gb,sa-east-1,GB,0.15,2026-11-15,Tabela pública de preços (ilustrativa para o laboratório)
+compute_hora,sa-east-1,hora de máquina,0.28,2026-11-15,Tabela pública de preços (ilustrativa para o laboratório)
+requisicoes_1k,sa-east-1,mil requisições,0.0007,2026-11-15,Tabela pública de preços (ilustrativa para o laboratório)

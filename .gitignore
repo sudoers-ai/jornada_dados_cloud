@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+# o trabalho do aluno e o estado dos chamados: ficam fora do git
+trabalho/
+chamados/
+.cenarios.json
+saida/
+# dados gerados no subir (reproduziveis pelo gerador)
+dados/

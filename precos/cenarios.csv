@@ -1,0 +1,4 @@
+cenario,regiao,armazenamento_gb,egress_gb,compute_horas,requisicoes_milhares
+pequeno,us-east-1,100,50,20,500
+medio_brasil,sa-east-1,1000,300,200,5000
+grande,us-east-1,10000,2000,1000,50000
