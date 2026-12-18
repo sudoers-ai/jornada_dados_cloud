@@ -13,6 +13,6 @@
 
 ## Como resolver
 
-1. Liste o que está em `bronze/`: `mc ls --recursive local/liga-lake/bronze/`
+1. Liste o que está em `bronze/`: `make mc args="ls --recursive local/liga-lake/bronze/"`
 2. Apague só os arquivos de teste (o `tmp/` e o `debug.log`).
 3. Confira: `make conferir c=j3`
