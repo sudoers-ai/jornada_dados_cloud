@@ -1,6 +1,6 @@
 # Quem só devia ler apagou um arquivo
 
-**De:** Bianca, do Financeiro
+**De:** Rafaela, da Controladoria
 
 > Socorro! O relatório de fechamento do mês sumiu do lake
 > (\`relatorios/fechamento.csv\`). Ele estava lá ontem. A analista jura que só

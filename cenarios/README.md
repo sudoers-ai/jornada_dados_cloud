@@ -37,8 +37,8 @@ cria) e é desfeito pelo `desfazer()`.
 
 | | O chamado | Quem pediu |
 |---|---|---|
-| `j1` | "Quem só devia ler apagou um arquivo" | Bianca, do Financeiro |
-| `j2` | "O bucket do lake está aberto para a internet" | Caio, da Segurança |
+| `j1` | "Quem só devia ler apagou um arquivo" | Rafaela, da Controladoria |
+| `j2` | "O bucket do lake está aberto para a internet" | Marta, da Prevenção a Fraude |
 | `j3` | "O lake encheu de arquivos de teste" | Diego, da Engenharia de Dados |
 
 ## Os três do Pleno (entrega 2)
@@ -48,9 +48,9 @@ O pedido traz só o sintoma; a causa fica escondida. Os de custo (`p1`, `p3`) us
 
 | | O chamado | Quem pediu |
 |---|---|---|
-| `p1` | "A fatura veio três vezes maior" | Elisa, do Financeiro |
-| `p2` | "A nossa senha está exposta em algum lugar do lake" | Caio, da Segurança |
-| `p3` | "Mudaram o lake para o Brasil e a conta pesou" | Rafael, de Operações |
+| `p1` | "A fatura veio três vezes maior" | Rafaela, da Controladoria |
+| `p2` | "A nossa senha está exposta em algum lugar do lake" | Marta, da Prevenção a Fraude |
+| `p3` | "Mudaram o lake para o Brasil e a conta pesou" | Paulo, da Logística |
 
 ## Os três do Sênior (entrega 2)
 
@@ -58,9 +58,9 @@ O pedido diz o que precisa acontecer; o como é decisão do aluno.
 
 | | O chamado | Quem pediu |
 |---|---|---|
-| `s1` | "E se tivermos que trocar de provedor?" | Mariana, da Arquitetura |
-| `s2` | "Ninguém deveria usar a chave de administrador no dia a dia" | Caio, da Segurança |
-| `s3` | "Provem que conseguimos reerguer o lake em outra região" | Mariana, da Arquitetura |
+| `s1` | "E se tivermos que trocar de provedor?" | Mariana, da Plataforma de Dados |
+| `s2` | "Ninguém deveria usar a chave de administrador no dia a dia" | Marta, da Prevenção a Fraude |
+| `s3` | "Provem que conseguimos reerguer o lake em outra região" | Mariana, da Plataforma de Dados |
 
 ## Testar
 

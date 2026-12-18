@@ -1,6 +1,6 @@
 # A nossa senha está exposta em algum lugar do lake
 
-**De:** Caio, da Segurança
+**De:** Marta, da Prevenção a Fraude
 
 > A varredura de hoje acusou a **senha do object storage em texto puro** dentro
 > do próprio lake `liga-lake` — qualquer um com acesso de leitura ao lake leva a
