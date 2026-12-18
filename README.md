@@ -34,7 +34,7 @@ do S3, e o aluno **não precisa de conta nem de cartão**.
 
 * [ ] **Docker** e **Docker Compose v2**
 * [ ] **`make`** — todos os comandos começam com ele
-* [ ] ~2 GB de RAM livres e ~2 GB de disco
+* [ ] ~2 GB de RAM livres e ~3 GB de disco (as ferramentas da Jornada, baixadas uma vez)
 
 > **Você não precisa instalar Python, DuckDB, MinIO nem o cliente `mc`.** Tudo roda em containers.
 
@@ -51,6 +51,22 @@ terminal do Ubuntu (WSL)**, nunca no PowerShell.
 | Ubuntu / Debian | `sudo apt update && sudo apt install make` |
 | Fedora | `sudo dnf install make` |
 | Mac | `xcode-select --install` |
+
+---
+
+## 📦 Instalar
+
+Você vai precisar do Docker aberto. Só isso.
+
+1. `make instalar` — baixa as ferramentas prontas da Jornada (só na primeira
+   vez; depois fica guardado no seu computador).
+2. `make subir` — liga tudo e deixa o ambiente pronto com os dados da Liga.
+
+Pronto. Comece pela primeira pasta da trilha.
+
+Dica: se um dia aparecer "há versão nova", é porque a Jornada melhorou as
+ferramentas. Enquanto você estiver no meio de um desafio, nada muda. Quando
+quiser atualizar, feche os desafios abertos e rode `make atualizar`.
 
 ---
 
@@ -80,14 +96,16 @@ make verificar
 
 Todas as linhas com ✅. Porta ocupada? O próprio comando diz qual linha do `.env` trocar.
 
-### 4. Suba o ambiente
+### 4. Instale as ferramentas e suba o ambiente
 
 <!-- rodar: shell -->
 ```bash
+make instalar
 make subir
 ```
 
-Na primeira vez ele monta a imagem (alguns minutos) e gera os dados da Liga (deterministicos).
+Na primeira vez, o `make instalar` baixa as ferramentas prontas da Jornada (as imagens da
+família, alguns minutos) e o `make subir` liga tudo e gera os dados da Liga (deterministicos).
 No fim, o console do MinIO fica em http://localhost:9122 (usuário `cloud-admin`, senha `cloud-admin-senha`).
 
 ### 5. Veja onde você está
