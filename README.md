@@ -213,11 +213,9 @@ Cortes rápidos sobre nuvem e infraestrutura.
 - [Data Centers e Computação Distribuída  Nova Era](https://www.youtube.com/shorts/eoNOCNRgxjU)
 <!-- videos:fim apoio -->
 
-## 📖 Artigos
+## 📺 Playlist
 
-Opcional, no Medium ou na playlist [A História do Bit](https://www.youtube.com/playlist?list=PLN6BLxkzCZuM):
-
-- [A Era dos Agentes](https://medium.com/@aquino.vale/capítulo-09-a-era-dos-agentes-quando-a-inteligência-aprendeu-a-agir-57b36771e457): para onde a infraestrutura de dados caminha
+Para assistir em vídeo, a playlist [A História do Bit](https://www.youtube.com/playlist?list=PLN6BLxkzCZuM) (opcional).
 
 Deixe seu like e comentário nos vídeos do YouTube, isso ajuda e incentiva nosso trabalho.
 
@@ -258,4 +256,12 @@ Aulas e artigos mais longos, para quem quer ir além da trilha.
 **Processamento massivo paralelo**
 
 - [Um pouco sobre processamento massivo paralelo](https://medium.com/@aquino.vale/um-pouco-sobre-processamento-massivo-paralelo-5111ea82dfce) — artigo
+
+**A nuvem e a evolução humana**
+
+- [A Revolução da Cloud e a Evolução Humana: Um Paralelo Inesperado](https://medium.com/@aquino.vale/a-revolu%C3%A7%C3%A3o-da-cloud-e-a-evolu%C3%A7%C3%A3o-humana-um-paralelo-inesperado-1bb4329a1f5e) — artigo
+
+**Para onde a infraestrutura caminha**
+
+- [Capítulo 09 — A Era dos Agentes: Quando a Inteligência Aprendeu a Agir](https://medium.com/@aquino.vale/cap%C3%ADtulo-09-a-era-dos-agentes-quando-a-intelig%C3%AAncia-aprendeu-a-agir-57b36771e457) — artigo
 <!-- videos:fim aprofundar -->
