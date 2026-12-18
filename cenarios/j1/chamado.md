@@ -16,7 +16,7 @@ lake **e** a chave \`chave-leitura\` só consegue ler (a escrita e a exclusão s
 1. Veja o que a chave pode fazer hoje. A política dela ficou em \`chamados/j1_politica.json\`
    (acesso total — é esse o problema).
 2. Restaure o arquivo: há uma cópia em \`.lixeira/fechamento.csv\`, dentro do mesmo bucket.
-   \`mc cp local/liga-lake/.lixeira/fechamento.csv local/liga-lake/relatorios/fechamento.csv\`
+   `make mc args="cp local/liga-lake/.lixeira/fechamento.csv local/liga-lake/relatorios/fechamento.csv"`
 3. Deixe a política só de leitura (apague as ações de escrita) e recrie a chave:
    \`make chave f=chamados/j1_politica.json\`
 4. Confira: \`make conferir c=j1\`

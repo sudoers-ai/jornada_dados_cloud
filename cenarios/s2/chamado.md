@@ -17,5 +17,5 @@ continua intacto.
 1. Escreva duas políticas de acesso (padrão AWS/MinIO): uma só de leitura; outra
    com escrita restrita a `bronze/`.
 2. Crie as duas chaves a partir delas
-   (`mc admin user svcacct add local cloud-admin --access-key ... --policy ...`).
+   (`make mc args="admin user svcacct add local cloud-admin --access-key ... --policy ..."`).
 3. Confira: `make conferir c=s2`.

@@ -12,6 +12,6 @@
 
 ## Como resolver
 
-1. Veja a regra de acesso anônimo do bucket: \`mc anonymous get local/liga-lake\`
+1. Veja a regra de acesso anônimo do bucket: `make mc args="anonymous get local/liga-lake"`
 2. Feche o acesso público (o dado continua lá para as chaves com credencial).
 3. Confira: \`make conferir c=j2\`
