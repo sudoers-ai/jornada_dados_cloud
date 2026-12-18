@@ -1,4 +1,5 @@
 .env
+.liga.lock
 __pycache__/
 *.pyc
 # o trabalho do aluno e o estado dos chamados: ficam fora do git

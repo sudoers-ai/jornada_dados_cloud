@@ -1,11 +1,17 @@
 # ==========================================================================
 # Liga Sudoers - Fundamentos de cloud e decisoes de arquitetura
 #
-#   minio   object storage compativel com S3: o seu "data lake" na nuvem
-#   lab     a bancada: Python, DuckDB, pyarrow e o cliente mc. Onde voce trabalha.
+#   minio       object storage compativel com S3: o seu "data lake" na nuvem
+#   lab         a bancada: Python, DuckDB, pyarrow, boto3 e o cliente mc. Onde
+#               voce trabalha. Vem da FAMILIA 2027.1 (ghcr.io/sudoers-ai/liga-base).
+#   liga-dados  servico de uso unico: entrega os dados congelados do MOMENTO da
+#               Liga num volume nomeado (so leitura) e encerra. O lab le desse
+#               volume para montar o data lake.
 #
-# Repositorio AUTOCONTIDO: nao depende de nenhum outro repo no ar, nem de
-# conta, cartao ou nuvem de verdade. As portas so ficam visiveis na sua
+# As imagens Python vem da FAMILIA 2027.1 (a mesma de todas as disciplinas) e os
+# dados vem do MOMENTO (liga-dados). A versao fica em liga.versao (FAMILIA e
+# MOMENTO). Repositorio AUTOCONTIDO: nao depende de nenhum outro repo no ar, nem
+# de conta, cartao ou nuvem de verdade. As portas so ficam visiveis na sua
 # maquina (127.0.0.1).
 # ==========================================================================
 name: jornada_dados_cloud
@@ -34,15 +40,26 @@ services:
       retries: 30
     networks: [cloud_net]
 
+  # servico de uso unico: popula o volume 'momento' com os dados congelados da
+  # Liga (imagem SO de dados) e encerra. O "make subir" o executa uma vez.
+  liga-dados:
+    image: ghcr.io/sudoers-ai/liga-dados:${MOMENTO}
+    container_name: cloud_dados
+    command: ["true"]
+    volumes:
+      - momento:/momento
+    restart: "no"
+    networks: [cloud_net]
+
   lab:
-    build: ./ferramentas
-    image: jornada_dados_cloud/lab
+    image: ghcr.io/sudoers-ai/liga-base:${FAMILIA}
     container_name: cloud_lab
     # roda com o SEU usuario: os arquivos que voce salvar em trabalho/ continuam seus
     user: "${UID:-1000}:${GID:-1000}"
     environment:
       TZ: America/Sao_Paulo
       PYTHONPATH: /app
+      MOMENTO: ${MOMENTO}
       S3_ENDPOINT: http://minio:9000
       AWS_ACCESS_KEY_ID: cloud-admin
       AWS_SECRET_ACCESS_KEY: cloud-admin-senha
@@ -51,10 +68,13 @@ services:
       MC_CONFIG_DIR: /tmp/mc
     volumes:
       - ./:/app
+      - momento:/momento:ro
     working_dir: /app
     depends_on:
       minio:
         condition: service_healthy
+      liga-dados:
+        condition: service_completed_successfully
     # mantem o container de pe, sem porta exposta: o trabalho e pela linha de comando (make)
     command: ["sleep", "infinity"]
     healthcheck:
@@ -70,3 +90,4 @@ networks:
 
 volumes:
   miniodata:
+  momento:

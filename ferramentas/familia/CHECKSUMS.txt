@@ -1,0 +1,5 @@
+# sha256 das pecas comuns e da copia fiel dos Dockerfiles - nao editar
+d888721a5117565cf1fc9ca68d08d6ded30b31dfc732f949e7bff2542fd62590  liga.mk
+1d8a1a699e158912bb828aef08baba233e5445cdd8f0575d7011c35ef6395247  checar_familia.py
+1d2e4d77d865a1939b15776d889e391b40a355a786fa1550bc2447598a6040b5  ferramentas/familia/liga-base/Dockerfile
+9e0f1bed86203143c29e2c127901ef0c7d8e96985a9646567485b0182996dd2b  ferramentas/familia/liga-python/Dockerfile
