@@ -7,8 +7,8 @@
 set -euo pipefail
 cd /app
 
-echo "  gerando os dados da Liga (deterministicos)..."
-python -m gerador.liga_cloud_gen
+echo "  gerando os dados da Liga a partir do momento (deterministicos)..."
+python -m gerador.gerar_dados
 
 echo "  montando o parquet (dados/pedidos.parquet)..."
 python - <<'PY'
