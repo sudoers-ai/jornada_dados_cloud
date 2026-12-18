@@ -21,12 +21,15 @@ Isso tem três efeitos que você vai ver com os próprios olhos:
 2. **Vários motores, um dado só.** DuckDB e pyarrow leem o MESMO objeto, sem copiar.
 3. **Duas contas separadas.** Guardar (por GB/mês) é uma conta; processar (por hora) é outra.
 
-> 📺 **Para ver o conceito** (opcional):
->
-> - [DataLake — Sudoers](https://www.youtube.com/watch?v=QnKoXtrKfgs) (11 min) — o que é um data lake
-> - [Zonas do Data Lake](https://www.youtube.com/watch?v=LepiBOeFaIk) (24 min) — bronze, prata e ouro
-> - [Data Lake vs DW vs Lake House](https://www.youtube.com/watch?v=fypYvwFgwNQ) (4 min) — onde o object storage entra
-> - [Formatos de arquivo (Parquet, Delta, Iceberg)](https://www.youtube.com/watch?v=uqm6x2mjJuA) (2 min)
+<!-- videos:inicio -->
+## 🎬 Vídeos desta etapa
+
+- [Engenharia de Dados  Domine o Armazenamento Distribuído!](https://www.youtube.com/shorts/Mih933R15Qc) — corte rápido
+- [02 - DataLake - Sudoers](https://www.youtube.com/watch?v=QnKoXtrKfgs)
+- [Zonas Data Lake](https://www.youtube.com/watch?v=LepiBOeFaIk)
+- [Aula 17 -  Data Lake vs  DW vs Lake House](https://www.youtube.com/watch?v=fypYvwFgwNQ)
+- [Aula 12 - Formatos de Arquivos (Hudi, Delta, Iceberg)](https://www.youtube.com/watch?v=uqm6x2mjJuA)
+<!-- videos:fim -->
 
 ## ▶️ Passo a passo
 

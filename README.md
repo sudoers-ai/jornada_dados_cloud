@@ -202,18 +202,20 @@ Usuário e senha do MinIO: `cloud-admin` / `cloud-admin-senha` (só na sua máqu
 
 ---
 
-## 📺 Recursos complementares
+<!-- videos:inicio apoio -->
+## 📚 Material de apoio
 
-Vídeos do canal da Sudoers. São opcionais; cada roteiro indica os da sua etapa.
+Cortes rápidos sobre nuvem e infraestrutura.
 
-- [Falando sobre Cloud — Sudoers](https://www.youtube.com/watch?v=KUecjxoa4AQ) (14 min) — nuvem, provedores e serviços
-- [Uso da Cloud](https://www.youtube.com/watch?v=jYb3bO_-6sA) (3 min)
-- [DataLake — Sudoers](https://www.youtube.com/watch?v=QnKoXtrKfgs) (11 min) — o que é um data lake
-- [Zonas do Data Lake](https://www.youtube.com/watch?v=LepiBOeFaIk) (24 min) — bronze, prata e ouro
-- [Data Lake vs DW vs Lake House](https://www.youtube.com/watch?v=fypYvwFgwNQ) (4 min)
-- [Formatos de arquivo (Parquet, Delta, Iceberg)](https://www.youtube.com/watch?v=uqm6x2mjJuA) (2 min)
+**Cloud em 1 minuto**
 
-**📖 Artigos** (opcional), no Medium ou na playlist [A História do Bit](https://www.youtube.com/playlist?list=PLN6BLxkzCZuM):
+- [Cloud  A Revolução Tecnológica para Negócios](https://www.youtube.com/shorts/-9fWGyLAz_I)
+- [Data Centers e Computação Distribuída  Nova Era](https://www.youtube.com/shorts/eoNOCNRgxjU)
+<!-- videos:fim apoio -->
+
+## 📖 Artigos
+
+Opcional, no Medium ou na playlist [A História do Bit](https://www.youtube.com/playlist?list=PLN6BLxkzCZuM):
 
 - [A Era dos Agentes](https://medium.com/@aquino.vale/capítulo-09-a-era-dos-agentes-quando-a-inteligência-aprendeu-a-agir-57b36771e457): para onde a infraestrutura de dados caminha
 

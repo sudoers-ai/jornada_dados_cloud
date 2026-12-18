@@ -56,6 +56,12 @@ folga para arredondamento). Travou? `make gabarito e=4`.
 * [ ] Montei `trabalho/04_estimativa.csv` com os três cenários
 * [ ] `make conferir e=4` termina com **Etapa 4 conferida**
 
+<!-- videos:inicio -->
+## 🎬 Vídeos desta etapa
+
+- [DBRE com PostgreSQL | Aula 63 – Banco na nuvem e FinOps: latência e custo](https://www.youtube.com/watch?v=Cda9bu9hlSM)
+<!-- videos:fim -->
+
 ---
 
 # ➡️ Continue em [trilha/05_seguranca/README.md](../05_seguranca/README.md)

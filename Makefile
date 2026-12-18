@@ -162,6 +162,7 @@ testar-cenarios: ## (manutencao) abre, reprova e desfaz cada chamado; s=PASTA te
 
 testar-docs: ## (manutencao) sentinela da familia + links, alvos make e arquivos citados (sem Docker)
 	@python3 checar_familia.py .
+	@$(MAKE) --no-print-directory conferir-videos
 	@python3 tests/conferir_docs.py
 
 # -------------------------------------------------------- provas (publico/privado)

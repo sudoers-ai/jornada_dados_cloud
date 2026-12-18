@@ -14,10 +14,13 @@ A Liga não vai se casar com um provedor sem saber o que existe do outro lado. Q
 tudo que você usa numa nuvem tem um equivalente nas outras — com outro nome. Saber o
 mapa é o primeiro passo para não ficar **preso** a um fornecedor (lock-in).
 
-> 📺 **Para ver o panorama** (opcional):
->
-> - [Falando sobre Cloud — Sudoers](https://www.youtube.com/watch?v=KUecjxoa4AQ) (14 min) — nuvem e provedores
-> - [Uso da Cloud](https://www.youtube.com/watch?v=jYb3bO_-6sA) (3 min)
+<!-- videos:inicio -->
+## 🎬 Vídeos desta etapa
+
+- [Cloud-Hybrid é o novo normal](https://www.youtube.com/shorts/wAEfPiUsmBk) — corte rápido
+- [04 - Falando sobre Cloud - Sudoers](https://www.youtube.com/watch?v=KUecjxoa4AQ)
+- [Aula 10 - Uso da Cloud](https://www.youtube.com/watch?v=jYb3bO_-6sA)
+<!-- videos:fim -->
 
 ## ▶️ Passo a passo
 
