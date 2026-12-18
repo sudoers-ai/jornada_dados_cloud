@@ -13,7 +13,7 @@ Cada chamado é uma pasta cenarios/<c>/:
     dica1.md a dica3.md   as dicas
     cenario.py            abrir(), desfazer() e conferir(aberto_em) -> [(ok, texto)]
 
-O repositório não sabe de moedas: o relógio e as moedas são da Jornada.
+O repositório não sabe de tokens: o relógio, o preço das dicas e os tokens de conhecimento são da Jornada.
 O estado fica em .cenarios.json (fora do git).
 """
 import datetime

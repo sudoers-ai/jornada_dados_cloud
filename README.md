@@ -1,5 +1,7 @@
 # ☁️ Liga Sudoers — Fundamentos de cloud e decisões de arquitetura
 
+<!-- JORNADA_NOME: pendente -->
+
 > Parte da **Jornada de Dados**. A Liga Sudoers (o e-commerce que entrega em SP, MG e RJ)
 > vai sair do servidor da sala ao lado. **O que vai para a nuvem, em que serviço e quanto custa?**
 >
@@ -165,7 +167,7 @@ aparece **no seu ambiente**. São 9 no total: 3 do 🟢 Júnior (`j1` a `j3`), 3
 | `make cenario c=0` | desfaz os chamados abertos |
 
 > Quem é da Liga Sudoers (Os escolhidos) abre os chamados pela **Jornada**, na tela
-> **Meu trabalho**, onde cada chamado tem relógio e vale 🪙 moedas da Liga.
+> **Meu trabalho**, onde cada chamado tem relógio e vale 🪙 tokens de conhecimento.
 
 Para quem mantém o repositório: [como os chamados são feitos](./cenarios/README.md).
 
