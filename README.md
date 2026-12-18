@@ -203,7 +203,7 @@ Usuário e senha do MinIO: `cloud-admin` / `cloud-admin-senha` (só na sua máqu
 ---
 
 <!-- videos:inicio apoio -->
-## 📚 Material de apoio
+## 🎬 Cortes de apoio
 
 Cortes rápidos sobre nuvem e infraestrutura.
 

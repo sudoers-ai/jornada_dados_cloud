@@ -30,6 +30,7 @@ etapas:
 # Nenhum chamado do Junior (j1 a j3) tem corte que case no catalogo ainda (lista de gravar).
 
 # Cortes de apoio, agrupados por tema.
+apoio_titulo: "## 🎬 Cortes de apoio"
 apoio_intro: "Cortes rápidos sobre nuvem e infraestrutura."
 apoio:
   Cloud em 1 minuto:
