@@ -1,6 +1,6 @@
 # Provem que conseguimos reerguer o lake em outra região
 
-**De:** Mariana, da Arquitetura
+**De:** Mariana, da Plataforma de Dados
 
 > Simulação de desastre: e se a região do nosso lake cair? A diretoria quer a
 > **prova** de que a gente consegue reerguer o lake em **outra região** sem perder

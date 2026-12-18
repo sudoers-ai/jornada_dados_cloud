@@ -1,6 +1,6 @@
 # E se tivermos que trocar de provedor?
 
-**De:** Mariana, da Arquitetura
+**De:** Mariana, da Plataforma de Dados
 
 > O jurídico pediu um **plano de saída**: se um dia a gente precisar trocar de
 > provedor de nuvem, o que vem junto e o que fica preso? Olhei a nossa stack

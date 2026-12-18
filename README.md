@@ -34,7 +34,7 @@ do S3, e o aluno **não precisa de conta nem de cartão**.
 
 * [ ] **Docker** e **Docker Compose v2**
 * [ ] **`make`** — todos os comandos começam com ele
-* [ ] ~2 GB de RAM livres e ~2 GB de disco
+* [ ] ~2 GB de RAM livres e ~3 GB de disco (as ferramentas da Jornada, baixadas uma vez)
 
 > **Você não precisa instalar Python, DuckDB, MinIO nem o cliente `mc`.** Tudo roda em containers.
 
@@ -51,6 +51,22 @@ terminal do Ubuntu (WSL)**, nunca no PowerShell.
 | Ubuntu / Debian | `sudo apt update && sudo apt install make` |
 | Fedora | `sudo dnf install make` |
 | Mac | `xcode-select --install` |
+
+---
+
+## 📦 Instalar
+
+Você vai precisar do Docker aberto. Só isso.
+
+1. `make instalar` — baixa as ferramentas prontas da Jornada (só na primeira
+   vez; depois fica guardado no seu computador).
+2. `make subir` — liga tudo e deixa o ambiente pronto com os dados da Liga.
+
+Pronto. Comece pela primeira pasta da trilha.
+
+Dica: se um dia aparecer "há versão nova", é porque a Jornada melhorou as
+ferramentas. Enquanto você estiver no meio de um desafio, nada muda. Quando
+quiser atualizar, feche os desafios abertos e rode `make atualizar`.
 
 ---
 
@@ -80,14 +96,16 @@ make verificar
 
 Todas as linhas com ✅. Porta ocupada? O próprio comando diz qual linha do `.env` trocar.
 
-### 4. Suba o ambiente
+### 4. Instale as ferramentas e suba o ambiente
 
 <!-- rodar: shell -->
 ```bash
+make instalar
 make subir
 ```
 
-Na primeira vez ele monta a imagem (alguns minutos) e gera os dados da Liga (deterministicos).
+Na primeira vez, o `make instalar` baixa as ferramentas prontas da Jornada (as imagens da
+família, alguns minutos) e o `make subir` liga tudo e gera os dados da Liga (deterministicos).
 No fim, o console do MinIO fica em http://localhost:9122 (usuário `cloud-admin`, senha `cloud-admin-senha`).
 
 ### 5. Veja onde você está
@@ -184,20 +202,20 @@ Usuário e senha do MinIO: `cloud-admin` / `cloud-admin-senha` (só na sua máqu
 
 ---
 
-## 📺 Recursos complementares
+<!-- videos:inicio apoio -->
+## 🎬 Cortes de apoio
 
-Vídeos do canal da Sudoers. São opcionais; cada roteiro indica os da sua etapa.
+Cortes rápidos sobre nuvem e infraestrutura.
 
-- [Falando sobre Cloud — Sudoers](https://www.youtube.com/watch?v=KUecjxoa4AQ) (14 min) — nuvem, provedores e serviços
-- [Uso da Cloud](https://www.youtube.com/watch?v=jYb3bO_-6sA) (3 min)
-- [DataLake — Sudoers](https://www.youtube.com/watch?v=QnKoXtrKfgs) (11 min) — o que é um data lake
-- [Zonas do Data Lake](https://www.youtube.com/watch?v=LepiBOeFaIk) (24 min) — bronze, prata e ouro
-- [Data Lake vs DW vs Lake House](https://www.youtube.com/watch?v=fypYvwFgwNQ) (4 min)
-- [Formatos de arquivo (Parquet, Delta, Iceberg)](https://www.youtube.com/watch?v=uqm6x2mjJuA) (2 min)
+**Cloud em 1 minuto**
 
-**📖 Artigos** (opcional), no Medium ou na playlist [A História do Bit](https://www.youtube.com/playlist?list=PLN6BLxkzCZuM):
+- [Cloud  A Revolução Tecnológica para Negócios](https://www.youtube.com/shorts/-9fWGyLAz_I)
+- [Data Centers e Computação Distribuída  Nova Era](https://www.youtube.com/shorts/eoNOCNRgxjU)
+<!-- videos:fim apoio -->
 
-- [A Era dos Agentes](https://medium.com/@aquino.vale/capítulo-09-a-era-dos-agentes-quando-a-inteligência-aprendeu-a-agir-57b36771e457): para onde a infraestrutura de dados caminha
+## 📺 Playlist
+
+Para assistir em vídeo, a playlist [A História do Bit](https://www.youtube.com/playlist?list=PLN6BLxkzCZuM) (opcional).
 
 Deixe seu like e comentário nos vídeos do YouTube, isso ajuda e incentiva nosso trabalho.
 
@@ -229,3 +247,21 @@ Este projeto está licenciado sob a **Licença SUDOERS**.
 ---
 
 # ➡️ Comece em [trilha/01_storage-compute/README.md](./trilha/01_storage-compute/README.md)
+
+<!-- videos:inicio aprofundar -->
+## Para aprofundar
+
+Aulas e artigos mais longos, para quem quer ir além da trilha.
+
+**Processamento massivo paralelo**
+
+- [Um pouco sobre processamento massivo paralelo](https://medium.com/@aquino.vale/um-pouco-sobre-processamento-massivo-paralelo-5111ea82dfce) — artigo
+
+**A nuvem e a evolução humana**
+
+- [A Revolução da Cloud e a Evolução Humana: Um Paralelo Inesperado](https://medium.com/@aquino.vale/a-revolu%C3%A7%C3%A3o-da-cloud-e-a-evolu%C3%A7%C3%A3o-humana-um-paralelo-inesperado-1bb4329a1f5e) — artigo
+
+**Para onde a infraestrutura caminha**
+
+- [Capítulo 09 — A Era dos Agentes: Quando a Inteligência Aprendeu a Agir](https://medium.com/@aquino.vale/cap%C3%ADtulo-09-a-era-dos-agentes-quando-a-intelig%C3%AAncia-aprendeu-a-agir-57b36771e457) — artigo
+<!-- videos:fim aprofundar -->

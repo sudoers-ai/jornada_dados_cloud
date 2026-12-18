@@ -1,6 +1,6 @@
 # Mudaram o lake para o Brasil e a conta pesou
 
-**De:** Rafael, de Operações
+**De:** Paulo, da Logística
 
 > Pra "reduzir latência", o time migrou todo o nosso uso da nuvem para a região
 > do Brasil (`sa-east-1`). Só que a conta mensal pulou: antes, nos EUA

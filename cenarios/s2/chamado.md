@@ -1,6 +1,6 @@
 # Ninguém deveria usar a chave de administrador no dia a dia
 
-**De:** Caio, da Segurança
+**De:** Marta, da Prevenção a Fraude
 
 > Hoje **todo serviço nosso usa a chave de administrador** (`cloud-admin`), que
 > pode tudo no lake. Se ela vaza, perdemos tudo — inclusive a pasta do RH

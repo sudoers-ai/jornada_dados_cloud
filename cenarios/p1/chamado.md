@@ -1,6 +1,6 @@
 # A fatura veio três vezes maior
 
-**De:** Elisa, do Financeiro
+**De:** Rafaela, da Controladoria
 
 > Tomei um susto com a fatura da nuvem: novembro veio **US$ 214,80**, quase
 > **3x** o que a gente orça todo mês (**US$ 70,80**). E o volume de dados não

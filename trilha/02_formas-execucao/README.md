@@ -66,6 +66,12 @@ Travou? `make gabarito e=2`.
 * [ ] Preenchi `trabalho/02_tempo.csv`
 * [ ] `make conferir e=2` termina com **Etapa 2 conferida**
 
+<!-- videos:inicio -->
+## 🎬 Vídeos desta etapa
+
+- [Cloud Computing  A Revolução da Infraestrutura como Serviço](https://www.youtube.com/shorts/4_xWeCiYYB0) — corte rápido
+<!-- videos:fim -->
+
 ---
 
 # ➡️ Continue em [trilha/03_provedores/README.md](../03_provedores/README.md)

@@ -1,6 +1,6 @@
 # O bucket do lake está aberto para a internet
 
-**De:** Caio, da Segurança
+**De:** Marta, da Prevenção a Fraude
 
 > Rodei uma varredura e o nosso bucket `liga-lake` está respondendo a quem
 > **não tem credencial nenhuma**. Ou seja: qualquer pessoa na internet baixa os

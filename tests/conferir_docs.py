@@ -51,7 +51,10 @@ for arq in arquivos(".md"):
             erros.append("%s: link quebrado -> %s" % (arq, alvo))
 
 # 2 e 3. comandos make e etapas -------------------------------------------
-alvos_make = set(re.findall(r"^([a-zA-Z0-9_-]+):", ler("Makefile"), re.M))
+_makefiles = ler("Makefile")
+if os.path.isfile(os.path.join(RAIZ, "liga.mk")):     # alvos vindos do include liga.mk
+    _makefiles += "\n" + ler("liga.mk")
+alvos_make = set(re.findall(r"^([a-zA-Z0-9_-]+):", _makefiles, re.M))
 ETAPAS = {str(n) for n in range(0, 7)} | {"N"}
 n_make = 0
 for arq in arquivos(".md"):
