@@ -22,14 +22,19 @@ Baixe em https://www.docker.com/products/docker-desktop/ e instale. Em
 
 ## 3. No Ubuntu, instale as ferramentas e baixe o repositório
 
+Digite uma linha de cada vez:
+
 ```bash
 sudo apt update && sudo apt install -y make git
-cd ~
+mkdir -p ~/jornada
+cd ~/jornada
 git clone https://github.com/sudoers-ai/jornada_dados_cloud.git
 cd jornada_dados_cloud
 ```
 
-> ⚠️ Guarde o repositório **dentro** do Ubuntu (em `~`), não em `/mnt/c/...`: no disco do
+É a mesma pasta do botão **Instalar**, então a Jornada reconhece a cópia. Se ela já estiver aberta, recarregue a página.
+
+> ⚠️ Guarde o repositório **dentro** do Ubuntu (em `~/jornada`), não em `/mnt/c/...`: no disco do
 > Windows tudo fica lento e às vezes quebra permissão.
 
 ## 4. Confira e suba
