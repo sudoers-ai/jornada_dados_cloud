@@ -39,7 +39,9 @@ make conferir e=6
 
 A conferência checa que o ADR não está mais no modelo, tem as quatro seções e trata dos
 três requisitos (escala, custo e localização). O **conteúdo da decisão é seu** — o
-professor avalia a qualidade. Um exemplo pronto: `make gabarito e=6`.
+professor avalia a qualidade.
+
+🧭 **Travou?** Não há gabarito para baixar: os tokens de conhecimento vêm do que você mesmo resolve. Leia o «Se deu errado» da etapa, rode `make conferir e=6` para ver o que falta e peça ajuda na **Recepção** da Liga (o grupo em que você entra pelo link que o Cogno te envia no privado ao entrar na Liga): cole essa saída e marque o Oráculo. Os colegas ajudam, e o Cogno responde com uma dica enigmática, nunca com a resposta pronta.
 
 ## ✅ Antes de seguir
 

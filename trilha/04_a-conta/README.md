@@ -48,7 +48,9 @@ make conferir e=4
 ```
 
 A conferência refaz a conta a partir da mesma planilha e compara com a sua (com 1% de
-folga para arredondamento). Travou? `make gabarito e=4`.
+folga para arredondamento).
+
+🧭 **Travou?** Não há gabarito para baixar: os tokens de conhecimento vêm do que você mesmo resolve. Leia o «Se deu errado» da etapa, rode `make conferir e=4` para ver o que falta e peça ajuda na **Recepção** da Liga (o grupo em que você entra pelo link que o Cogno te envia no privado ao entrar na Liga): cole essa saída e marque o Oráculo. Os colegas ajudam, e o Cogno responde com uma dica enigmática, nunca com a resposta pronta.
 
 ## ✅ Antes de seguir
 

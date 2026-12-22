@@ -58,7 +58,7 @@ A conferência não olha os segundos exatos (que mudam de máquina para máquina
 olha a **estrutura** e a **coerência** da tabela — o ocioso fecha com janela menos uso,
 o gerenciado fica muito ocioso, o serverless fica a zero e o cluster usa mais de uma máquina.
 
-Travou? `make gabarito e=2`.
+🧭 **Travou?** Não há gabarito para baixar: os tokens de conhecimento vêm do que você mesmo resolve. Leia o «Se deu errado» da etapa, rode `make conferir e=2` para ver o que falta e peça ajuda na **Recepção** da Liga (o grupo em que você entra pelo link que o Cogno te envia no privado ao entrar na Liga): cole essa saída e marque o Oráculo. Os colegas ajudam, e o Cogno responde com uma dica enigmática, nunca com a resposta pronta.
 
 ## ✅ Antes de seguir
 
