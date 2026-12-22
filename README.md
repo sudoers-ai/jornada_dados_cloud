@@ -1,6 +1,7 @@
 # ☁️ Liga Sudoers — Fundamentos de cloud e decisões de arquitetura
 
-<!-- JORNADA_NOME: pendente -->
+> 🗺️ **Na Jornada, este curso é «O servidor da sala ao lado».** Você decide a arquitetura de nuvem da empresa: separa storage de compute, faz a conta, tranca o acesso e defende a escolha.
+> Veja onde ele fica no [Mapa da Jornada](https://sudoers-ai.github.io/#/mapa/jornada_dados_cloud) e [como a Jornada funciona](https://sudoers-ai.github.io/#/como).
 
 > Parte da **Jornada de Dados**. A Liga Sudoers (o e-commerce que entrega em SP, MG e RJ)
 > vai sair do servidor da sala ao lado. **O que vai para a nuvem, em que serviço e quanto custa?**
