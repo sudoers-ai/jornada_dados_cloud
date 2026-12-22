@@ -303,8 +303,8 @@ def etapa4():
         if abs(valor - esperado) <= max(0.01, esperado * 0.01):
             rel.ok("%s: US$ %.2f/mês, fecha com a planilha do repositório" % (cen, esperado))
         else:
-            rel.erro("%s: a sua conta (US$ %.2f) não fecha com a planilha (US$ %.2f)"
-                     % (cen, valor, esperado),
+            rel.erro("%s: a sua conta (US$ %.2f) não fecha com a planilha"
+                     % (cen, valor),
                      "some armazenamento + egress + compute + requisições, aos preços de precos/precos.csv")
     return rel
 

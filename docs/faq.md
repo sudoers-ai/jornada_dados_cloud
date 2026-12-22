@@ -13,7 +13,7 @@ Rode `make lake-carregar` (a etapa 1 sobe os dados para o object storage).
 Ela precisa ler de `s3://liga-lake/bronze/pedidos.parquet` com `read_parquet(...)` e
 devolver `uf`, `pedidos`, `faturamento`, só dos pedidos `entregue`.
 
-🧭 **Travou?** Não há gabarito para baixar: os tokens de conhecimento vêm do que você mesmo resolve. Leia o «Se deu errado» da etapa, rode `make conferir e=1` para ver o que falta e peça ajuda na **Recepção** da Liga (o grupo em que você entra pelo link que o Cogno te envia no privado ao entrar na Liga): cole essa saída e marque o Oráculo. Os colegas ajudam, e o Cogno responde com uma dica enigmática, nunca com a resposta pronta.
+🧭 **Travou?** Não há gabarito para baixar: os tokens de conhecimento vêm do que você mesmo resolve. Leia o «FAQ» do curso, rode `make conferir e=1` para ver o que falta e peça ajuda na **Recepção** da Liga (o grupo em que você entra pelo link que o Cogno te envia no privado ao entrar na Liga): cole essa saída e marque o Oráculo. Os colegas ajudam, e o Cogno responde com uma dica enigmática, nunca com a resposta pronta.
 
 **`make conferir e=5` diz que a chave conseguiu escrever.**
 A sua política está permissiva demais. Deixe só `s3:GetObject`, `s3:GetBucketLocation` e
