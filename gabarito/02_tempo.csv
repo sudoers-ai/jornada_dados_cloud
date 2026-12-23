@@ -1,4 +1,0 @@
-forma,replicas,janela_min,uso_min,ocioso_min,cobranca
-gerenciado,1,1440,20,1420,por tempo ligado (hora de máquina, 24h por dia)
-serverless,1,20,20,0,por execução (só o tempo de uso)
-cluster,4,20,20,0,por máquina e tempo ligado (4 máquinas no job)

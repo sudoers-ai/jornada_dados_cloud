@@ -33,7 +33,7 @@ include liga.mk
 
 .PHONY: ajuda verificar subir carregar status derruba limpar logs consertar diagnostico \
         lake-carregar ler-duckdb ler-pyarrow compute-fora forma-gerenciado forma-serverless \
-        forma-cluster chave conferir progresso gabarito mc \
+        forma-cluster chave conferir progresso mc \
         cenario dica cenarios testar-trilha testar-cenarios testar-docs \
         testar-sem-solucao testar-com-solucao
 
@@ -135,10 +135,6 @@ progresso:   ## o seu placar: o que ja esta pronto na trilha
 	@bash scripts/esperar.sh
 	@$(NO_LAB) python -m liga.progresso
 
-gabarito:    ## aplica a RESPOSTA pronta de uma etapa (make gabarito e=3; sem e=, todas)
-	@bash scripts/esperar.sh
-	@$(NO_LAB) python -m liga.gabarito $(e)
-
 # ---------------------------------------------------------------- chamados do dia a dia
 cenario:     ## abre um chamado do dia a dia (make cenario c=j1); c=0 desfaz os abertos
 	@test -n "$(c)" || (echo "uso: make cenario c=j1   (c=0 desfaz os abertos; a lista: make cenarios)" && exit 1)
@@ -151,7 +147,7 @@ dica:        ## a proxima dica de um chamado (make dica c=j1)
 cenarios:    ## os chamados do dia a dia: abertos, resolvidos e as dicas vistas
 	@bash scripts/cenario.sh listar
 
-testar-trilha: ## (manutencao) aplica o gabarito do zero e confere todas as etapas
+testar-trilha: ## (manutencao) confere todas as etapas do zero (so via testar-com-solucao)
 	@bash scripts/esperar.sh
 	@$(NO_LAB) python tests/testar_trilha.py $(args)
 
@@ -164,6 +160,7 @@ testar-docs: ## (manutencao) sentinela da familia + links, alvos make e arquivos
 	@python3 checar_familia.py .
 	@$(MAKE) --no-print-directory conferir-videos
 	@python3 tests/conferir_docs.py
+	@python3 tests/test_conferir_numero.py
 
 # -------------------------------------------------------- provas (publico/privado)
 testar-sem-solucao: subir ## (prova publica) etapas e chamados reprovam sem nada feito + docs
@@ -175,6 +172,6 @@ testar-sem-solucao: subir ## (prova publica) etapas e chamados reprovam sem nada
 testar-com-solucao: subir ## (prova privada) aplica SOLUCOES=<pasta>: solucoes aprovam, erradas reprovam
 	@test -n "$(SOLUCOES)" || (echo "uso: make testar-com-solucao SOLUCOES=<pasta das solucoes>" && exit 1)
 	@test -d "$(SOLUCOES)" || { echo "  A pasta das solucoes nao existe: $(SOLUCOES)"; exit 1; }
-	@$(MAKE) --no-print-directory testar-trilha
+	@bash scripts/trilha_privada.sh "$(SOLUCOES)" $(MAKE) --no-print-directory testar-trilha
 	@$(MAKE) --no-print-directory testar-cenarios s=$(SOLUCOES)
 	@$(MAKE) --no-print-directory testar-docs

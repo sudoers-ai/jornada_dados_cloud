@@ -1,9 +1,0 @@
-componente,aws,azure,gcp
-object storage,Amazon S3,Azure Blob Storage,Google Cloud Storage
-data warehouse,Amazon Redshift,Azure Synapse Analytics,Google BigQuery
-processamento spark/batch,Amazon EMR,Azure HDInsight,Google Cloud Dataproc
-orquestracao,AWS Step Functions,Azure Data Factory,Google Cloud Composer
-mensageria/streaming,Amazon Kinesis,Azure Event Hubs,Google Cloud Pub/Sub
-banco relacional gerenciado,Amazon RDS,Azure SQL Database,Google Cloud SQL
-funcao serverless,AWS Lambda,Azure Functions,Google Cloud Functions
-gestao de segredos,AWS Secrets Manager,Azure Key Vault,Google Secret Manager

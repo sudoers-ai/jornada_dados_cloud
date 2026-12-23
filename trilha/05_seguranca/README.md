@@ -57,7 +57,9 @@ make conferir e=5
 ```
 
 A conferência usa a sua chave para **ler** (tem que funcionar) e para **escrever** (tem
-que ser negado). Se a sua política deixar escrever, a prova reprova. Travou? `make gabarito e=5`.
+que ser negado). Se a sua política deixar escrever, a prova reprova.
+
+🧭 **Travou?** Não há gabarito para baixar: os tokens de conhecimento vêm do que você mesmo resolve. Leia o «FAQ» do curso, rode `make conferir e=5` para ver o que falta e peça ajuda na **Recepção** da Liga (o grupo em que você entra pelo link que o Cogno te envia no privado ao entrar na Liga): cole essa saída e marque o Oráculo. Os colegas ajudam, e o Cogno responde com uma dica enigmática, nunca com a resposta pronta.
 
 ## ✅ Antes de seguir
 

@@ -26,7 +26,7 @@ cria) e é desfeito pelo `desfazer()`.
 ## As regras
 
 * **Nenhum atalho resolve.** O defeito vive numa peça nova (um prefixo ou uma chave de acesso que o
-  chamado cria), que nem o `make gabarito` nem o `make lake-carregar` consertam.
+  chamado cria), que o `make lake-carregar` não conserta.
 * **Só vale com o chamado aberto:** sem o `make cenario`, o `make conferir c=` reprova.
 * **Sem estragar o resto:** a conferência também checa que o dado de verdade continua intacto.
 * **A última linha diz o que falta**, em português: é ela que a Jornada mostra.

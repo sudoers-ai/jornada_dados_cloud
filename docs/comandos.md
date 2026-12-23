@@ -35,7 +35,6 @@ Todo comando da disciplina começa com `make`. A lista completa: `make ajuda`.
 | `make conferir e=N` | confere a etapa `N` (0 a 6), item por item |
 | `make conferir` | confere todas as etapas |
 | `make progresso` | o seu placar |
-| `make gabarito e=N` | aplica a resposta pronta da etapa `N` |
 
 ## Chamados do dia a dia
 
@@ -51,6 +50,5 @@ Todo comando da disciplina começa com `make`. A lista completa: `make ajuda`.
 
 | Comando | O que faz |
 |---|---|
-| `make testar-trilha` | aplica o gabarito do zero e confere tudo |
 | `make testar-cenarios` | abre, reprova e desfaz cada chamado |
 | `make testar-docs` | confere links e comandos citados (sem Docker) |

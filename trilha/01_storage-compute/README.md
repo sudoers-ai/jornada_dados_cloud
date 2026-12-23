@@ -102,7 +102,7 @@ Conferindo a etapa 1 - Storage e compute separados (trilha/01_storage-compute/RE
 ✅ Etapa 1 conferida. Roteiro seguinte: trilha/02_formas-execucao/README.md
 ```
 
-Travou na consulta? `make gabarito e=1` aplica a resposta pronta em `trabalho/`.
+🧭 **Travou?** Não há gabarito para baixar: os tokens de conhecimento vêm do que você mesmo resolve. Leia o «FAQ» do curso, rode `make conferir e=1` para ver o que falta e peça ajuda na **Recepção** da Liga (o grupo em que você entra pelo link que o Cogno te envia no privado ao entrar na Liga): cole essa saída e marque o Oráculo. Os colegas ajudam, e o Cogno responde com uma dica enigmática, nunca com a resposta pronta.
 
 ## ✅ Antes de seguir
 
