@@ -5,13 +5,14 @@ import os
 
 import botocore
 
-from liga.comum import BUCKET, OBJETO_BRONZE, RAIZ, boto, objeto_existe, mc
+from liga.comum import BUCKET, OBJETO_BRONZE, RAIZ, TRABALHO, boto, objeto_existe, mc
 from liga.cenarios import Recusa
 from liga.seguranca import ACESSO, SEGREDO
 
 OBJ = "relatorios/fechamento.csv"
 LIXEIRA = ".lixeira/fechamento.csv"
 POL = os.path.join(RAIZ, "chamados", "j1_politica.json")
+POL_ETAPA5 = os.path.join(TRABALHO, "05_politica.json")
 CONTEUDO = b"mes,uf,faturamento\n2026-11,SP,984512.30\n2026-11,MG,412003.11\n2026-11,RJ,233891.044\n"
 POL_RUIM = {"Version": "2012-10-17",
             "Statement": [{"Effect": "Allow", "Action": ["s3:*"],
@@ -45,6 +46,10 @@ def desfazer():
         except botocore.exceptions.ClientError:
             pass
     mc("admin", "user", "svcacct", "rm", "local", ACESSO, checar=False)
+    # a chave tem o mesmo nome da que o aluno criou na etapa 5: devolve a dele
+    if os.path.isfile(POL_ETAPA5):
+        mc("admin", "user", "svcacct", "add", "local", "cloud-admin",
+           "--access-key", ACESSO, "--secret-key", SEGREDO, "--policy", POL_ETAPA5, checar=False)
     try:
         os.remove(POL)
     except OSError:
