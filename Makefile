@@ -161,6 +161,7 @@ testar-docs: ## (manutencao) sentinela da familia + links, alvos make e arquivos
 	@$(MAKE) --no-print-directory conferir-videos
 	@python3 tests/conferir_docs.py
 	@python3 tests/test_conferir_numero.py
+	@python3 tests/test_recusa.py
 
 # -------------------------------------------------------- provas (publico/privado)
 testar-sem-solucao: subir ## (prova publica) etapas e chamados reprovam sem nada feito + docs
